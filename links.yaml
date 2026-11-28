@@ -60,6 +60,10 @@ links:
         icon: fa-solid fa-train
         href: https://crail.app
         info: MBTA Commuter Rail platform number tool
+      - text: Orange
+        icon: fa-solid fa-pied-piper-hat
+        href: https://orange.hoob.io
+        info: Safety tool for outdoor activities in MA
       - text: TelBox
         icon: fa-solid fa-ethernet
         href: http://telbox.net
